@@ -47,3 +47,13 @@ Priority: High. Estimate: 3 SP. Status: Done.
 | FR-2.9 | Selecting option 2 with valid data evaluates y for every x starting from start up to end by adding step on each iteration, using the piecewise formula defined in Section 1.2. | Reference check: for start = -3, end = -1, step = 1, n = 2, outputs y = 105.00, 288.00, and 96.00  |
 | FR-2.10 | The results are printed in a bordered ASCII table with two columns, formatting all numerical values to two decimal places. | Manual console check |
 
+### 3.3 Logical database requirements
+
+The program does not use a database or external storage files. While running, it holds only the active session parameters in RAM:
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| x_start | double | the start of x |
+| x_end | double | the end of x |
+| step | double | the step |
+| n | int | the upper limit of the formula |
