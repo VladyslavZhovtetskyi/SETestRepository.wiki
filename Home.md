@@ -15,6 +15,6 @@ A console C++ program that builds a table of y(x) for formula No. 7 on an interv
 
 | Story | Status |
 |---|---|
-| US-2, US-3, US-4| Done |
+| US-1, US-2 US-3, US-4| Done |
 | US-5 (this document) | In progress |
 | US-6 | Planned, Sprint 5 |
