@@ -8,7 +8,7 @@ A console C++ program that builds a table of y(x) for formula No. 7 on an interv
 - [[Introduction|Introduction]]: purpose, definitions, formula, references
 - [[Product|Product]]: what the program does and limits
 - [[Requirements|Requirements]]: requirements grouped by user story
-- [[Checks and limits|Checks-and-limits]]: non-functional requirements and checks
+- [[Validation]]: non-functional requirements and checks
 - [[Traceability|Traceability]]: user stories, requirements, sprints
 
 ## Status
