@@ -1,4 +1,4 @@
-### 3.3 Logical database requirements
+### 5.1 Logical database requirements
 
 The program does not use a database or external storage files. While running, it holds only the active session parameters in RAM:
 
@@ -9,7 +9,7 @@ The program does not use a database or external storage files. While running, it
 | step | double | the step |
 | n | int | the upper limit of the formula |
 
-### 3.4 Software system attributes
+### 5.2 Software system attributes
 
 
 | ID | Attribute | Requirement | Verification |
@@ -23,7 +23,7 @@ The program does not use a database or external storage files. While running, it
 | QA-1.7 | Testability | Deterministic console output and documented reference values allow straightforward verification and future unit testing. | Reference calculation check |
 
 
-### 3.5 Environment characteristics
+### 5.3 Environment characteristics
 
 **Hardware.** Any standard desktop or laptop capable of running a C++ console executable.
 
