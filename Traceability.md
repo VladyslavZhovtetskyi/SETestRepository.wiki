@@ -27,3 +27,11 @@ Story points are assigned to user stories only. The table shows the planned and 
 | US-4 | #10 (#11, #12, #13) | Repository setup, source publication, README and diagrams | High | 3 | 3 | Done |
 | US-5 | #23 (#24, #25, #26) | SRS specification document | High | 3 | 4 | In progress |
 | US-6 | #27 (#28, #29, #30) | Refactoring, exception handling, unit tests | Low | 5 | 5 | Product Backlog |
+
+### 4.3 Priority and estimation scales
+
+| Priority | Meaning | Criterion | Examples from the project |
+| --- | --- | --- | --- |
+| High | The main function does not work, or the work cannot be accepted, without it | Removing it breaks the calculation or the data input | FR-2.2 (one valid number per line), FR-2.6 (validation of n), FR-2.9 (calculation of the table) |
+| Medium | It improves the program or the project, but the program still works without it | Removing it makes the program harder to use or to check | FR-1.2 (invalid menu choice), FR-1.4 (blocked calculation), FR-2.7 (default values), FR-2.10 (table format) |
+| Low | It is desirable, but it does not affect the main function | Removing it changes nothing for the user | Refactoring into functions (US-6) |
