@@ -49,7 +49,7 @@ Priority: High. Estimate: 3 SP. Status: Done.
 
 ### 3.2.1 Detailed requirement specifications
 
-The tables above give a short overview. five requirements are specified below with the full set of parameters of the requirement template.
+The tables above give a short overview. Five requirements are specified below with the full set of parameters of the requirement template.
 
 #### FR-1.2: Handling of an invalid menu choice
 
