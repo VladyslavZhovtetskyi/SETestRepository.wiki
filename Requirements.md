@@ -49,26 +49,25 @@ Priority: High. Estimate: 3 SP. Status: Done.
 
 ### 3.2.1 Detailed requirement specifications
 
-The tables above give a short overview. Seven requirements are specified below with the full set of parameters, in two styles: as a list and as a table.
+The tables above give a short overview. Seven requirements are specified below with the full set of parameters of the requirement template.
 
-#### FR-1.2 — Handling of an invalid menu choice
+#### FR-1.2: Handling of an invalid menu choice
 
-- **Type:** Functional requirement
-- **Priority:** Medium
-- **Source:** Laboratory assignment, US-2 (#5)
-- **Description:** If the user enters anything other than 1, 2, 3 or 4 at the main menu prompt, the program shall display an error message and show the menu prompt again.
-- **Rationale:** A wrong key press must not stop the program or start a wrong action.
-- **Preconditions:** The main menu prompt is shown.
-- **Inputs:** Any text typed at the menu prompt.
-- **Expected Result:** The message "Please type 1, 2, 3 or 4" and the menu prompt again.
-- **Acceptance Criteria:**
-  1. The input 5 is rejected with the message.
-  2. The input abc is rejected with the message.
-  3. The input 0 is rejected with the message.
-  4. After the message, the menu prompt appears again and the program keeps running.
-  5. The data entered earlier does not change.
-- **Dependencies:** FR-1.1
-- **Status:** Implemented
+| Parameter | Value |
+| --- | --- |
+| Requirement ID | FR-1.2 |
+| Requirement Type | Functional |
+| Title | Handling of an invalid menu choice |
+| Description | If the user enters anything other than 1, 2, 3 or 4 at the main menu prompt, the program shall display an error message and show the menu prompt again. |
+| Priority | Medium |
+| Source | Laboratory assignment, US-2 (#5) |
+| Rationale | A wrong key press must not stop the program or start a wrong action. |
+| Preconditions | The main menu prompt is shown. |
+| Inputs | Any text typed at the menu prompt. |
+| Expected Result | The message "Please type 1, 2, 3 or 4" and the menu prompt again. |
+| Acceptance Criteria | 1. The input 5 is rejected with the message.<br>2. The input abc is rejected with the message.<br>3. The input 0 is rejected with the message.<br>4. After the message, the menu prompt appears again and the program keeps running.<br>5. The data entered earlier does not change. |
+| Dependencies | FR-1.1 |
+| Status | Implemented |
 
 #### FR-1.4: Calculation without data is blocked
 
@@ -106,41 +105,41 @@ The tables above give a short overview. Seven requirements are specified below w
 | Dependencies | FR-2.1, FR-2.7 |
 | Status | Implemented |
 
-#### FR-2.6 — Validation of the parameter n
+#### FR-2.6: Validation of the parameter n
 
-- **Type:** Functional requirement
-- **Priority:** High
-- **Source:** Laboratory assignment, US-3 (#22)
-- **Description:** The program shall accept n only as a whole number greater than 1.
-- **Rationale:** n is the upper limit of the counters in the formula (section 1.1), so it must be a whole number, and the project limits it to values greater than 1.
-- **Preconditions:** The program asks for n, the fourth parameter.
-- **Inputs:** One line typed by the user.
-- **Expected Result:** The value is accepted if it is a whole number greater than 1. Otherwise, the program shows a message and asks again.
-- **Acceptance Criteria:**
-  1. The values 2 and 10 are accepted.
-  2. The values 1, 0 and −3 are rejected with the message "Must be greater than 1, try again".
-  3. The value 2.5 is rejected with the message "Not a number, try again", because the line is not a single whole number.
-  4. After 5 failed attempts, the program assigns n = 4 (FR-2.7).
-- **Dependencies:** FR-2.2, FR-2.7
-- **Status:** Implemented
+| Parameter | Value |
+| --- | --- |
+| Requirement ID | FR-2.6 |
+| Requirement Type | Functional |
+| Title | Validation of the parameter n |
+| Description | The program shall accept n only as a whole number greater than 1. |
+| Priority | High |
+| Source | Laboratory assignment, US-3 (#22) |
+| Rationale | n is the upper limit of the counters in the formula (section 1.1), so it must be a whole number, and the project limits it to values greater than 1. |
+| Preconditions | The program asks for n, the fourth parameter. |
+| Inputs | One line typed by the user. |
+| Expected Result | The value is accepted if it is a whole number greater than 1. Otherwise, the program shows a message and asks again. |
+| Acceptance Criteria | 1. The values 2 and 10 are accepted.<br>2. The values 1, 0 and −3 are rejected with the message "Must be greater than 1, try again".<br>3. The value 2.5 is rejected with the message "Not a number, try again", because the line is not a single whole number.<br>4. After 5 failed attempts, the program assigns n = 4 (FR-2.7). |
+| Dependencies | FR-2.2, FR-2.7 |
+| Status | Implemented |
 
-#### FR-2.7 — Default values after repeated input errors
+#### FR-2.7: Default values after repeated input errors
 
-- **Type:** Functional requirement
-- **Priority:** Medium
-- **Source:** Laboratory assignment, US-3 (#22)
-- **Description:** The program shall assign a default value to a parameter if the user fails to enter a valid value for it in 5 attempts, and shall notify the user.
-- **Rationale:** The user always gets a complete set of data and cannot be stuck in an endless input loop.
-- **Preconditions:** The user selected option 1 and is entering start, end, step or n.
-- **Inputs:** Invalid text or invalid values typed for one parameter.
-- **Expected Result:** The parameter gets its default value, a message shows this value, and the program continues with the next parameter.
-- **Acceptance Criteria:**
-  1. After each of the first four invalid attempts, the program shows the reason and asks again.
-  2. After the fifth invalid attempt, the program assigns the default: start = 8, end = start + 10, step = 2, n = 4.
-  3. The program shows a message with the assigned value and says that it can be changed with option 1.
-  4. The program does not terminate and continues with the next parameter.
-- **Dependencies:** FR-2.1–FR-2.6
-- **Status:** Implemented
+| Parameter | Value |
+| --- | --- |
+| Requirement ID | FR-2.7 |
+| Requirement Type | Functional |
+| Title | Default values after repeated input errors |
+| Description | The program shall assign a default value to a parameter if the user fails to enter a valid value for it in 5 attempts, and shall notify the user. |
+| Priority | Medium |
+| Source | Laboratory assignment, US-3 (#22) |
+| Rationale | The user always gets a complete set of data and cannot be stuck in an endless input loop. |
+| Preconditions | The user selected option 1 and is entering start, end, step or n. |
+| Inputs | Invalid text or invalid values typed for one parameter. |
+| Expected Result | The parameter gets its default value, a message shows this value, and the program continues with the next parameter. |
+| Acceptance Criteria | 1. After each of the first four invalid attempts, the program shows the reason and asks again.<br>2. After the fifth invalid attempt, the program assigns the default: start = 8, end = start + 10, step = 2, n = 4.<br>3. The program shows a message with the assigned value and says that it can be changed with option 1.<br>4. The program does not terminate and continues with the next parameter. |
+| Dependencies | FR-2.1–FR-2.6 |
+| Status | Implemented |
 
 #### FR-2.9: Calculation of the result table
 
