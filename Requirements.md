@@ -141,42 +141,6 @@ The tables above give a short overview. Seven requirements are specified below w
 | Dependencies | FR-2.1–FR-2.6 |
 | Status | Implemented |
 
-#### FR-2.9: Calculation of the result table
-
-| Parameter | Value |
-| --- | --- |
-| Requirement ID | FR-2.9 |
-| Requirement Type | Functional |
-| Title | Calculation of the result table |
-| Description | The program shall evaluate y for every x from start to end with the given step, using the piecewise formula of section 1.2. |
-| Priority | High |
-| Source | Laboratory assignment, US-3 (#22) |
-| Rationale | The table of y(x) is the main purpose of the program. |
-| Preconditions | The values of start, end, step and n are entered and valid, and the user selects option 2. |
-| Inputs | start, end, step, n. |
-| Expected Result | A table of pairs x and y. |
-| Acceptance Criteria | 1. For x < −2, y is the double sum of (i + x − j)² for i = 0..n+3 and j = 0..n.<br>2. For x ≥ −2, y is the product of (7x − j) for j = 1..n minus 6x multiplied by the sum of (j + 2) / j² for j = 1..n (the sum starts at j = 1, see section 1.2).<br>3. The first row has x = start, and every next x is the previous one plus step, up to end.<br>4. For start = −3, end = −1, step = 1 and n = 2, the table shows 105.00, 288.00 and 96.00. |
-| Dependencies | FR-2.1–FR-2.8, FR-2.10 |
-| Status | Implemented |
-
-#### FR-2.10: Format of the result table
-
-| Parameter | Value |
-| --- | --- |
-| Requirement ID | FR-2.10 |
-| Requirement Type | Functional |
-| Title | Format of the result table |
-| Description | The program shall print the results as a framed table with the columns x and y, with one row per calculated x and all values shown with two decimal places. |
-| Priority | Medium |
-| Source | Laboratory assignment (wireframe), US-3 (#22) |
-| Rationale | A fixed format makes the results easy to read and to compare with reference values. |
-| Preconditions | The calculation is started with valid data (FR-2.9). |
-| Inputs | The pairs x and y calculated by FR-2.9. |
-| Expected Result | A framed table in the console. |
-| Acceptance Criteria | 1. The table has a title and a header with the columns x and y.<br>2. Every x from start up to end has exactly one row.<br>3. x and y are shown with two decimal places.<br>4. The table is closed by a bottom border line.<br>5. For start = −3, end = −1, step = 1 and n = 2, the rows are: −3.00 / 105.00, −2.00 / 288.00, −1.00 / 96.00. |
-| Dependencies | FR-2.9 |
-| Status | Implemented |
-
 ### 3.3 Logical database requirements
 
 The program does not use a database or external storage files. While running, it holds only the active session parameters in RAM:
