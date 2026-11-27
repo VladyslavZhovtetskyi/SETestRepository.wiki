@@ -66,7 +66,3 @@ The velocity of a sprint is the sum of the story points of its completed user st
 | 3 | US-4 | 3 | 3 |
 | 4 | US-5 | 3 | in progress |
 | 5 | US-6 | 5 | planned |
-
-The average velocity of the completed sprints is about 3.7 SP. It is used to plan the next sprint: if the planned points are close to the average, the sprint is kept as it is. Sprint 5 has 5 SP, which is higher than the average, because it adds new work (unit tests), so it may be split during planning.
-
-The points and the hours were estimated after the work was done, to show the method, so the hours give only the order of magnitude.
