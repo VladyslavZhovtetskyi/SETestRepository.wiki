@@ -4,8 +4,6 @@
 
 **Author:** Zhotetskyi V. V., group KN-226e, NTU “KhPI”
 
-**User story:** US-5 (#23), Sprint 4
-
 **Version:** 1, November 2026
 
 
