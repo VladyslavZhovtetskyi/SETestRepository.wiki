@@ -13,17 +13,17 @@ Only the attributes that can be verified in this project are specified. The othe
 
 | № | Requirement | Input or action | Expected result | Result |
 | --- | --- | --- | --- | --- |
-| 1 | QA-1.1 | Menu choice abc | An error message, the menu appears again | |
-| 2 | QA-1.1 | Menu choice 5 | An error message, the menu appears again | |
-| 3 | QA-1.1 | x_start = abc | "Not a number, try again" | |
-| 4 | QA-1.1 | x_start = 3abc | Rejected, the same question again | |
-| 5 | QA-1.1 | x_start = 5, x_end = 3 | "Must be greater than 5, try again" | |
-| 6 | QA-1.1 | step = 0 | Rejected with a message | |
-| 7 | QA-1.1 | n = 1, then n = 2.5 | Both are rejected with a message | |
-| 8 | QA-1.1 | x_start = −3, x_end = −1, step = 1, n = 2, calculated twice | The same table both times: 105.00, 288.00, 96.00 | |
-| 9 | QA-1.2 | Five wrong values for x_start | The program assigns x_start = 8, tells the user and goes on | |
-| 10 | QA-1.3 | Check the headers and run with the network off | Only standard headers, the program works | |
-| 11 | QA-1.4 | `g++ -std=c++14` build | The program builds without errors | |
+| 1 | QA-1.1 | Menu choice abc | An error message, the menu appears again | Passed |
+| 2 | QA-1.1 | Menu choice 5 | An error message, the menu appears again | Passed |
+| 3 | QA-1.1 | x_start = abc | "Not a number, try again" | Passed |
+| 4 | QA-1.1 | x_start = 3abc | Rejected, the same question again | Passed |
+| 5 | QA-1.1 | x_start = 5, x_end = 3 | "Must be greater than 5, try again" | Passed |
+| 6 | QA-1.1 | step = 0 | Rejected with a message | Passed |
+| 7 | QA-1.1 | n = 1, then n = 2.5 | Both are rejected with a message | Passed |
+| 8 | QA-1.1 | x_start = −3, x_end = −1, step = 1, n = 2, calculated twice | The same table both times: 105.00, 288.00, 96.00 | Passed |
+| 9 | QA-1.2 | Five wrong values for x_start | The program assigns x_start = 8, tells the user and goes on | Passed |
+| 10 | QA-1.3 | Check the headers and run with the network off | Only standard headers, the program works | Passed |
+| 11 | QA-1.4 | `g++ -std=c++14` build | The program builds without errors  | Passed |
 
 
 ### 5.2 Environment characteristics
