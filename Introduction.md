@@ -30,7 +30,7 @@ The product requirements mirror the user stories in the GitHub Product Backlog. 
 
 ### 1.2 System overview
 
-The Function Calculator is a console program in C++. It calculates the function for every x from the start value to the end value with the given step:
+The Function Calculator is a console program in C++. It calculates the function for every x from x_start to x_end with the given step:
 
 ```
 y = Σ (i = 0..n+3) Σ (j = 0..n) (i + x - j)²,                      if x < -2
