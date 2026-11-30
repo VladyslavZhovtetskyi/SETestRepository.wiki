@@ -1,15 +1,29 @@
 ### 5.1 Software system attributes
 
+Only the attributes that can be verified in this project are specified. The other typical attributes (maintainability, testability, security) are not specified here, because they cannot be checked in the current version. Maintainability and testability are addressed by the refactoring and the unit tests planned in US-6.
 
 | ID | Attribute | Requirement | Verification |
 | --- | --- | --- | --- |
-| QA-1.1 | Reliability | Identical input sequences always produce identical mathematical outputs, and malformed user input never terminates the program unexpectedly. | Boundary and invalid input testing |
-| QA-1.2 | Usability | The interface guides the user with clear prompts, rejects invalid entries with explanations, and falls back to safe default values after 5 failed attempts. | Manual console walkthrough |
-| QA-1.3 | Availability | The calculator runs locally as a standalone executable with zero dependency on external servers or internet connectivity. | Architectural inspection |
-| QA-1.4 | Security | The software collects, transmits, or stores no personal user data; all session data is discarded upon exit or reset. | Source code review |
-| QA-1.5 | Portability | Written in standard C++14, allowing compilation and execution across Windows, Linux, and macOS using `g++` or MSVC without code changes. | Cross-compiler build check |
-| QA-1.6 | Maintainability | Supported by architectural documentation to facilitate future modularization into functions. | Documentation review |
-| QA-1.7 | Testability | Deterministic console output and documented reference values allow straightforward verification and future unit testing. | Reference calculation check |
+| QA-1.1 | Reliability | The same input always gives the same results. A value that is invalid (text, or a number outside the allowed range) is rejected with a message, and the program does not stop. | Invalid and boundary input tests (section 3.4.1) |
+| QA-1.2 | Usability | The interface shows a clear prompt for every parameter, rejects an invalid entry with an explanation, and uses a default value after 5 failed attempts. | Manual console walkthrough (section 3.4.1) |
+| QA-1.3 | Availability | The program runs locally, uses no network and writes no files. | Check of the included headers (standard library only) and a run without a network connection |
+| QA-1.4 | Portability | The program is written in standard C++14 and builds with `g++ -std=c++14` without errors. | Build with g++ on [your operating system] and on a second compiler [name] |
+
+#### 5.1.1 Verification log
+
+| № | Requirement | Input or action | Expected result | Result |
+| --- | --- | --- | --- | --- |
+| 1 | QA-1.1 | Menu choice abc | An error message, the menu appears again | |
+| 2 | QA-1.1 | Menu choice 5 | An error message, the menu appears again | |
+| 3 | QA-1.1 | x_start = abc | "Not a number, try again" | |
+| 4 | QA-1.1 | x_start = 3abc | Rejected, the same question again | |
+| 5 | QA-1.1 | x_start = 5, x_end = 3 | "Must be greater than 5, try again" | |
+| 6 | QA-1.1 | step = 0 | Rejected with a message | |
+| 7 | QA-1.1 | n = 1, then n = 2.5 | Both are rejected with a message | |
+| 8 | QA-1.1 | x_start = −3, x_end = −1, step = 1, n = 2, calculated twice | The same table both times: 105.00, 288.00, 96.00 | |
+| 9 | QA-1.2 | Five wrong values for x_start | The program assigns x_start = 8, tells the user and goes on | |
+| 10 | QA-1.3 | Check the headers and run with the network off | Only standard headers, the program works | |
+| 11 | QA-1.4 | `g++ -std=c++14` build | The program builds without errors | |
 
 
 ### 5.2 Environment characteristics
