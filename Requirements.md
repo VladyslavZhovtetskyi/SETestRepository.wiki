@@ -49,7 +49,7 @@ Priority: High. Estimate: 3 SP. Status: Done.
 
 ### 3.2.1 Detailed requirement specifications
 
-The tables above give a short overview. Five requirements are specified below with the full set of parameters of the requirement template.
+The tables above give a short overview. Six requirements are specified below with the full set of parameters of the requirement template.
 
 #### FR-1.2: Handling of an invalid menu choice
 
@@ -139,6 +139,24 @@ The tables above give a short overview. Five requirements are specified below wi
 | Expected Result | The parameter gets its default value, a message shows this value, and the program continues with the next parameter. |
 | Acceptance Criteria | 1. After each of the first four invalid attempts, the program shows the reason and asks again.<br>2. After the fifth invalid attempt, the program assigns the default: start = 8, end = start + 10, step = 2, n = 4.<br>3. The program shows a message with the assigned value and says that it can be changed with option 1.<br>4. The program does not terminate and continues with the next parameter. |
 | Dependencies | FR-2.1–FR-2.6 |
+| Status | Implemented |
+
+#### FR-2.9: Calculation of the result table
+
+| Parameter | Value |
+| --- | --- |
+| Requirement ID | FR-2.9 |
+| Requirement Type | Functional |
+| Title | Calculation of the result table |
+| Description | The program shall evaluate y for every x from x_start to x_end with the given step, using the piecewise formula of section 1.2. |
+| Priority | High |
+| Source | Laboratory assignment, US-3 (#22) |
+| Rationale | The table of y(x) is the main purpose of the program. |
+| Preconditions | The values of x_start, x_end, step and n are entered and valid (FR-2.1–FR-2.8), and the user selects option 2. |
+| Inputs | x_start, x_end, step, n. |
+| Expected Result | A table of pairs x and y. |
+| Acceptance Criteria | 1. For x < −2, y is the double sum of (i + x − j)² for i = 0..n+3 and j = 0..n.<br>2. For x ≥ −2, y is the product of (7x − j) for j = 1..n, minus 6x multiplied by the sum of (j + 2) / j² for j = 1..n (the sum starts at j = 1, see section 1.2).<br>3. The value x = −2 is calculated by the second branch.<br>4. The first row has x = x_start. Every next x is the previous x plus step, and the last row has the largest x that does not exceed x_end.<br>5. For x_start = −3, x_end = −1, step = 1 and n = 2, the table shows y = 105.00, 288.00 and 96.00. |
+| Dependencies | FR-2.1–FR-2.8, FR-2.10 |
 | Status | Implemented |
 
 ### 3.3 Logical database requirements
