@@ -1,6 +1,6 @@
-## 4. Traceability
+## 5. Traceability
 
-### 4.1 Requirements traceability
+### 5.1 Requirements traceability
 
 Each requirement is linked to the user story it comes from, to the way it is verified, and to the sprint in which it was delivered.
 
@@ -15,7 +15,7 @@ Each requirement is linked to the user story it comes from, to the way it is ver
 | SRS document | US-5 (#23) | Document review | 4 | In progress |
 | Refactoring, exception handling, unit tests | US-6 (#27) | Unit tests (planned) | 5 | Product Backlog |
 
-### 4.2 Backlog overview
+### 5.2 Backlog overview
 
 Story points are assigned to user stories only. The table shows the planned and completed work per sprint.
 
@@ -28,7 +28,7 @@ Story points are assigned to user stories only. The table shows the planned and 
 | US-5 | #23 (#24, #25, #26) | SRS specification document | High | 3 | 4 | In progress |
 | US-6 | #27 (#28, #29, #30) | Refactoring, exception handling, unit tests | Low | 5 | 5 | Product Backlog |
 
-### 4.3 Priority and estimation scales
+### 5.3 Priority and estimation scales
 
 | Priority | Meaning | Criterion | Examples from the project |
 | --- | --- | --- | --- |
@@ -36,15 +36,15 @@ Story points are assigned to user stories only. The table shows the planned and 
 | Medium | It improves the program or the project, but the program still works without it | Removing it makes the program harder to use or to check | FR-1.2 (invalid menu choice), FR-1.4 (blocked calculation), FR-2.7 (default values), FR-2.10 (table format) |
 | Low | It is desirable, but it does not affect the main function | Removing it changes nothing for the user | Refactoring into functions (US-6) |
 
-### 4.4 Story point estimation
+### 5.4 Story point estimation
 
-#### 4.4.1 Approach
+#### 5.4.1 Approach
 
 In this project, a story point measures the size of a user story: how much work it needs, how complex it is and how many unknown parts it has. It does not measure hours. Story points are assigned to user stories only. Tasks have no points, but they are used to justify the estimate of their story.
 
 The baseline of 1 SP is the smallest complete piece of work in the project: reading the assignment, analysing the formula and drawing one diagram, or publishing the source code to the repository. Both take about 45–60 minutes of focused work. Every other story is compared with this baseline and rounded to the scale 1, 2, 3, 5, 8.
 
-#### 4.4.2 Estimates of the user stories
+#### 5.4.2 Estimates of the user stories
 
 | User story | SP | Tasks that make up the story | Comparison with the baseline | Approximate effort |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ The baseline of 1 SP is the smallest complete piece of work in the project: read
 | US-5: Specify the calculator requirements using an SRS document | 3 | SRS template and overview, functional and non-functional requirements, publication | One document in three steps | 2–3 hours |
 | US-6: Refactor the calculator, implement exception handling and unit testing | 5 | Functions, exception handling, unit tests | Changes the structure of existing code and adds new tests | 4–5 hours |
 
-#### 4.4.3 Velocity
+#### 5.4.3 Velocity
 
 The velocity of a sprint is the sum of the story points of its completed user stories.
 
