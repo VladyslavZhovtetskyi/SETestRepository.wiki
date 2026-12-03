@@ -1,4 +1,4 @@
-### 4.1 Software system attributes
+### 5.1 Software system attributes
 
 Only the attributes that can be verified in this project are specified. The other typical attributes (maintainability, testability, security) are not specified here, because they cannot be checked in the current version. Maintainability and testability are addressed by the refactoring and the unit tests planned in US-6.
 
@@ -9,7 +9,7 @@ Only the attributes that can be verified in this project are specified. The othe
 | QA-1.3 | Availability | The program runs locally, uses no network and writes no files. | Check of the included headers (standard library only) and a run without a network connection |
 | QA-1.4 | Portability | The program is written in standard C++14 and builds with `g++ -std=c++14` without errors. | Build with g++ on [your operating system] and on a second compiler [name] |
 
-#### 4.1.1 Verification log
+#### 5.1.1 Verification log
 
 | № | Requirement | Input or action | Expected result | Result |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ Only the attributes that can be verified in this project are specified. The othe
 | 11 | QA-1.4 | `g++ -std=c++14` build | The program builds without errors  | Passed |
 
 
-### 4.2 Environment characteristics
+### 5.2 Environment characteristics
 
 **Hardware.** Any standard desktop or laptop capable of running a C++ console executable.
 
