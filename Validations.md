@@ -1,13 +1,13 @@
 ### 5.1 Software system attributes
 
-Only the attributes that can be verified in this project are specified. The other typical attributes are not specified here, because they cannot be checked in the current version. Maintainability and testability are addressed by the refactoring and the unit tests planned in US-6.
+Only the quality attributes that can be verified in the current project version are specified. Other typical attributes are excluded because they cannot be evaluated at this stage.
 
 | ID | Attribute | Requirement | Verification |
 | --- | --- | --- | --- |
-| QA-1.1 | Reliability | The same input always gives the same results. A value that is invalid (text, or a number outside the allowed range) is rejected with a message, and the program does not stop. | Invalid and boundary input tests (section 3.4.1) |
-| QA-1.2 | Usability | The interface shows a clear prompt for every parameter, rejects an invalid entry with an explanation, and uses a default value after 5 failed attempts. | Manual console walkthrough (section 3.4.1) |
-| QA-1.3 | Availability | The program runs locally, uses no network and writes no files. | Check of the included headers (standard library only) and a run without a network connection |
-| QA-1.4 | Portability | The program is written in standard C++14 and builds with `g++ -std=c++14` without errors. | Build with g++ on [your operating system] and on a second compiler [name] |
+| QA-1.1 | Reliability | The program shall produce consistent and correct results for identical valid inputs. Invalid inputs shall be rejected with an error message without causing the program to terminate unexpectedly. | Run repeated tests with identical inputs and compare results with expected values. Test invalid and boundary inputs. Pass if all results are correct and invalid inputs are handled without unexpected termination. |
+| QA-1.2 | Usability | The program shall display clear prompts for each input parameter. Invalid entries shall produce an explanatory message and allow the user to try again. After five failed attempts, the predefined default value shall be used. | Perform a manual console walkthrough. Check prompts, error messages, repeated input requests, and the use of default values after five failed attempts. |
+| QA-1.3 | Testability | The program shall support unit testing of its core functions. Tests shall verify calculation logic, input validation, and expected results for different test cases. | Execute the unit tests implemented using the doctest framework. Pass if all tests complete successfully without failures. |
+| QA-1.4 | Maintainability | The program shall have a modular structure that allows individual components to be modified without requiring unnecessary changes to other components. | Review the source code structure and verify the separation of calculation logic, input/output operations, and user interface. |
 
 #### 5.1.1 Verification log
 
