@@ -1,6 +1,6 @@
 ### 5.1 Software system attributes
 
-Only the attributes that can be verified in this project are specified. The other typical attributes (maintainability, testability, security) are not specified here, because they cannot be checked in the current version. Maintainability and testability are addressed by the refactoring and the unit tests planned in US-6.
+Only the attributes that can be verified in this project are specified. The other typical attributes are not specified here, because they cannot be checked in the current version. Maintainability and testability are addressed by the refactoring and the unit tests planned in US-6.
 
 | ID | Attribute | Requirement | Verification |
 | --- | --- | --- | --- |
