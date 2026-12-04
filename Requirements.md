@@ -137,7 +137,7 @@ The tables above give a short overview. Six requirements are specified below wit
 | Preconditions | The user selected option 1 and is entering x_start, x_end, step or n. |
 | Inputs | Invalid text or invalid values typed for one parameter. |
 | Expected Result | The parameter gets its default value, a message shows this value, and the program continues with the next parameter. |
-| Acceptance Criteria | 1. After each of the first four invalid attempts, the program shows the reason and asks again.<br>2. After the fifth invalid attempt, the program assigns the default: x_start = 8, x_end = start + 10, step = 2, n = 4.<br>3. The program shows a message with the assigned value and says that it can be changed with option 1.<br>4. The program does not terminate and continues with the next parameter. |
+| Acceptance Criteria | 1. After each of the first four invalid attempts, the program shows the reason and asks again.<br>2. After the fifth invalid attempt, the program assigns the default: x_start = 8, x_end = x_start + 10, step = 2, n = 4.<br>3. The program shows a message with the assigned value and says that it can be changed with option 1.<br>4. The program does not terminate and continues with the next parameter. |
 | Dependencies | FR-2.1–FR-2.6 |
 | Status | Implemented |
 
