@@ -1,13 +1,13 @@
 ### 5.1 Software system attributes
 
-Only the quality attributes that can be verified in the current project version are specified. Other typical attributes are excluded because they cannot be evaluated at this stage.
+Only quality attributes that can be verified in the current project version are included.
 
 | ID     | Attribute       | Requirement | Verification |
 | ------ | --------------- | ----------- | ------------ |
-| QA-1.1 | Reliability     | The program shall produce correct and consistent calculation results for valid inputs. It shall reject invalid input and handle errors without unexpected termination. | Perform calculations using different valid inputs, including values from both branches of the piecewise function. Repeat calculations with identical inputs and compare the results. Test invalid inputs and verify that the program continues running. |
-| QA-1.2 | Usability       | The program shall provide clear instructions and explanatory messages during data entry. Invalid values shall be rejected, and the user shall be allowed to retry. After five unsuccessful attempts for a parameter, the program shall assign its predefined default value and notify the user. | Perform a manual console walkthrough. Check input prompts, error messages, repeated attempts, and default value assignment for all four parameters. |
-| QA-1.3 | Testability     | The program shall support unit testing of its calculation and input-validation functions independently of the console menu interface. | Execute unit tests implemented using the doctest framework. Verify calculation results for different inputs, both branches of the formula, and input-validation cases. Pass if all tests complete successfully without failures. |
-| QA-1.4 | Maintainability | The program shall have a modular structure consisting of separate functions and header/source files. The calculation logic, input handling, and user interface shall be organized so that individual parts can be modified without unnecessary changes to others. | Inspect the source code and verify the separation of responsibilities into functions and files. Check that the main function delegates operations to separate functions rather than containing the entire program logic. |
+| QA-1.1 | Reliability     | The program shall produce correct and consistent results and handle invalid inputs without unexpected termination. | Test different inputs, both formula branches, repeated calculations and invalid values. |
+| QA-1.2 | Usability       | The program shall provide clear prompts and error messages. After five failed attempts, a default value shall be assigned to the parameter. | Manually check prompts, error messages, retries and default values for all four parameters. |
+| QA-1.3 | Testability     | Calculation and input-validation functions shall support independent unit testing. | Run doctest unit tests and check that all tests pass. |
+| QA-1.4 | Maintainability | The program shall use separate functions and header/source files to organize its logic. | Inspect the code structure and verify the separation of responsibilities. |
 
 #### 5.1.1 Verification log
 
