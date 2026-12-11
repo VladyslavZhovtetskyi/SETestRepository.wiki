@@ -18,7 +18,7 @@ Only quality attributes that can be verified in the current project version are 
 | 3  | QA-1.1 | Enter invalid parameter values | Invalid values are rejected without program termination | Passed |
 | 4  | QA-1.2 | Enter abc as x_start | An error message appears, and the program asks again | Passed |
 | 5  | QA-1.2 | Enter five invalid values for each parameter | The corresponding default value is assigned and displayed | Passed |
-| 6  | QA-1.3 | Run doctest unit tests | All unit tests pass | Passed |
+| 6  | QA-1.3 | Run gtest unit tests | All unit tests pass | Passed |
 | 7  | QA-1.4 | Inspect header and source files | Code is organized into separate functions and files | Passed |
 | 8  | QA-1.4 | Inspect the main function | Main delegates operations to separate functions | Passed |
 
