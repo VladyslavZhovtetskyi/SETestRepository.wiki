@@ -6,7 +6,7 @@ Only quality attributes that can be verified in the current project version are 
 | ------ | --------------- | ----------- | ------------ |
 | QA-1.1 | Reliability     | The program shall produce correct and consistent results and handle invalid inputs without unexpected termination. | Test different inputs, both formula branches, repeated calculations and invalid values. |
 | QA-1.2 | Usability       | The program shall provide clear prompts and error messages. After five failed attempts, a default value shall be assigned to the parameter. | Manually check prompts, error messages, retries and default values for all four parameters. |
-| QA-1.3 | Testability     | Calculation and input-validation functions shall support independent unit testing. | Run doctest unit tests and check that all tests pass. |
+| QA-1.3 | Testability     | Calculation and input-validation functions shall support independent unit testing. | Run gtests and check that all tests pass. |
 | QA-1.4 | Maintainability | The program shall use separate functions and header/source files to organize its logic. | Inspect the code structure and verify the separation of responsibilities. |
 
 #### 5.1.1 Verification log
